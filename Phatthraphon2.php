@@ -3,7 +3,7 @@
 <body>
 
 <?php
-echo '2549 - 2569 =';
+echo 'Phatthraphon KU';
 ?> 
 
 </body>
